@@ -1,7 +1,7 @@
 #plant disease detection
 
 get the test data here:
-kaggle.com/kini
+(https://www.kaggle.com/datasets/vipoooool/new-plant-diseases-dataset)
 
 arrange into these folders:
 /test/test/
